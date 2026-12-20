@@ -1,0 +1,13 @@
+# Fichiers générés par Python
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Fichiers système macOS
+.DS_Store
+
+# Secrets (au cas où)
+.env
