@@ -18,6 +18,14 @@ def dechiffrer(message, cle):
     return chiffrer(message, -cle)
 
 
+def force_brute(message):
+    for cle in range(1, 26):
+        print(cle, dechiffrer(message, cle))
+
+
 print(chiffrer("BONJOUR", 3))
 print(chiffrer("ZEBRE", 3))
 print(dechiffrer("ERQMRXU", 3))
+print(chiffrer("BONJOUR", 26))
+
+force_brute("MCLGZ EF LD NLDDP NPDLC")
